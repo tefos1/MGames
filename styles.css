@@ -816,3 +816,10 @@ body {
 .images-container { display: flex; justify-content: center; align-items: center; gap: 15px; flex-wrap: wrap; margin: 20px 0; }
 .clue-image-wrapper { max-width: 500px; max-height: 500px; display: flex; justify-content: center; align-items: center; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 10px rgba(0,0,0,0.15); }
 .clue-image-wrapper img { max-width: 100%; max-height: 100%; object-fit: contain; }
+
+/* Difficulty Selector */
+.difficulty-bar { display: flex; justify-content: center; align-items: center; gap: 15px; padding: 15px 25px; margin-bottom: 25px; flex-wrap: wrap; background: rgba(30, 41, 59, 0.6); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 15px; backdrop-filter: blur(10px); }
+.difficulty-bar span { font-size: 1.2rem; font-weight: 700; color: #fff; margin-left: 10px; }
+.btn-diff { background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); color: #fff; padding: 10px 22px; font-size: 1.1rem; border-radius: 20px; cursor: pointer; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); font-family: inherit; font-weight: 600; display: flex; align-items: center; gap: 8px; }
+.btn-diff:hover { background: rgba(255, 255, 255, 0.15); transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.2); }
+.btn-diff.active { background: linear-gradient(145deg, #1ea1f2, #0d70b7); color: #fff; box-shadow: 0 6px 15px rgba(30, 161, 242, 0.4); border-color: transparent; transform: translateY(-3px) scale(1.05); }
